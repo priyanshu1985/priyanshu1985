@@ -1,166 +1,116 @@
 <div align="center">
 
-# Hi, I'm Priyanshu Manke 👋
+# Priyanshu Manke
 
-### AI • Full-Stack Development • Data Engineering • Cloud & DevOps
+**AI • Full-Stack • Data • Cloud**
 
-Building practical software products, AI-powered workflows, and reliable backend systems.
+*Curious mind, open perspective — building practical software, AI workflows, and scalable systems.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-priyanshu1985-2ea043?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyanshu1985)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu-manke-pm19/)
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-priyanshu1985-0d1117?style=for-the-badge&logo=github&logoColor=3fb950)](https://github.com/priyanshu1985)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=3fb950)](https://www.linkedin.com/in/priyanshu-manke-pm19/)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+### `whoami`
 
-- 🎓 Engineering student focused on **Artificial Intelligence & Data Science**.
-- 🛠️ I build full-stack applications using **React, React Native, Node.js, and Express**.
-- 🤖 Exploring applied AI: **LLM APIs, RAG, semantic search, OCR, and multi-agent workflows**.
-- 🔄 Interested in data engineering concepts, including **data extraction, cleaning, transformation, and loading**.
-- ☁️ Hands-on with cloud deployment workflows involving **AWS, Docker, and CI/CD**.
-- 🏆 Selected for the **Smart India Hackathon (SIH) 2025 Grand Finale**.
+- 🎓 Engineering student in **AI & Data Science**
+- ⚡ Building across **React, React Native, Node.js, FastAPI & Python**
+- 🤖 Exploring **LLMs, RAG, semantic search & multi-agent workflows**
+- ☁️ Shipping with **AWS, Docker & Supabase**
+- 🏆 **Smart India Hackathon (SIH) 2025** Grand Finalist
+- 🌱 Open-minded collaborator — always down to learn, experiment, and build cool things
 
-I enjoy taking a problem from an initial idea through implementation, integration, and deployment.
+---
 
-## 🧰 Tech Stack
-
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,python,java" alt="JavaScript, TypeScript, Python, Java" />
-</p>
-
-### Frontend & Mobile
-<p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap" alt="React, Tailwind CSS, Bootstrap" />
-</p>
-
-### Backend & APIs
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Node.js, Express, FastAPI" />
-</p>
-
-### Databases, Cloud & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=supabase,postgres,mongodb,aws,docker,git,github,linux" alt="Supabase, PostgreSQL, MongoDB, AWS, Docker, Git, GitHub, Linux" />
-</p>
-
-### AI & Data
-- **AI / LLM:** Gemini API, OpenAI API, Groq, Llama models, prompt-driven workflows
-- **AI concepts:** RAG, OCR, semantic search, embeddings, multi-agent workflows
-- **Data / ML:** Python, Pandas, NumPy, Scikit-learn
-- **Data workflows:** extraction, data cleaning, transformation, and loading (ETL)
-
-> Skills listed here reflect technologies and concepts I've worked with or explored in projects. My strongest day-to-day application stack is React, Node.js, Express, and Supabase.
-
-## 🚀 Featured Projects
-
-### 1. SnookHead — Snooker Cafe Management Platform
-A management platform designed to bring cafe operations into one workflow.
-
-- Role-based access and member management
-- QR-based workflows and wallet integration
-- Table booking with timed sessions
-- Food ordering, billing, and inventory management
-- Web application and React Native mobile application
-
-**Stack:** React, React Native, Node.js, Express, Supabase / PostgreSQL
-
-[Repository: snookhead_App](https://github.com/priyanshu1985/snookhead_App)
-
-### 2. DataTrack — AI-Powered Idea Validation
-An AI-assisted platform designed to help evaluate and research product ideas.
-
-- Agent-based workflow for structured idea analysis
-- LLM-powered research and insight generation
-- RAG, OCR, and semantic-search concepts in the research pipeline
-- FastAPI backend with a React frontend
-
-**Stack:** React, Tailwind CSS, Python, FastAPI, Groq, Llama 3.3 70B
-
-[Repository: nexus](https://github.com/priyanshu1985/nexus)
-
-### 3. AI-Powered Learning Assistant for Anganwadi — SIH 2025
-A team project developed for Smart India Hackathon, focused on an AI-powered learning assistant for the Anganwadi context.
-
-- Selected for the **SIH 2025 Grand Finale**
-- Focused on applying AI to an education and community-use case
-
-[Explore my repositories](https://github.com/priyanshu1985?tab=repositories)
-
-### 4. Vasooli AI — ETL Data Workflow
-A data workflow implemented during a Razorpay hackathon.
-
-- Extracted a dataset from Kaggle using Python
-- Cleaned and transformed the data
-- Loaded the processed data into Supabase
-
-**Stack:** Python, Pandas, Supabase
-
-## 🏅 Highlights
-
-- **Smart India Hackathon 2025:** Selected for the Grand Finale.
-- **Full-stack development:** Built web and mobile application features with React, React Native, Node.js, and Express.
-- **Cloud & deployment practice:** Worked with AWS services including EC2, S3, CloudFront, ECR, ECS, and Route 53, alongside Docker-based workflows.
-- **Data workflow implementation:** Built an ETL flow from Kaggle data to Supabase for a hackathon project.
-
-## 📊 GitHub Analytics
+### Tech Stack
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=priyanshu1985&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&rank_icon=github" alt="Priyanshu's GitHub stats" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu1985&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9" alt="Most used languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=priyanshu1985&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+[![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://www.python.org/)
+[![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/)
+[![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)](https://cloud.google.com/)
+[![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)](https://firebase.google.com/)
+[![Render](https://img.shields.io/badge/Render-brightgreen.svg?style=for-the-badge&logo=render&logoColor=white)](https://render.com/)
+[![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
+[![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
+[![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white)](https://www.chartjs.org/)
+[![Context-API](https://img.shields.io/badge/Context--Api-000000.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](https://react.dev/learn/passing-data-deeply-with-context)
+[![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)](https://www.djangoproject.com/)
+[![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)](https://expressjs.com/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
+[![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+[![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)](https://jwt.io/)
+[![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)](https://redux.js.org/)
+[![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white)](https://react-hook-form.com/)
+[![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)](https://reactrouter.com/)
+[![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white)](https://tanstack.com/query)
+[![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](https://reactnative.dev/)
+[![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](https://react.dev/)
+[![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%23BBDEAD)](https://nodemon.io/)
+[![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)](https://wordpress.org/)
+[![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![Amazon DynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white)](https://aws.amazon.com/dynamodb/)
+[![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
+[![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)](https://www.adobe.com/)
+[![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/)
+[![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)](https://matplotlib.org/)
+[![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)](https://www.tensorflow.org/)
+[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
+[![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=%23FF7139)](https://github.com/priyanshu1985)
+[![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://www.postman.com/)
+[![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white)](https://store.epicgames.com/)
+[![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white)](https://www.riotgames.com/)
+[![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/)
 
 </div>
 
-## 📈 Contribution Activity
+---
+
+### GitHub Pulse
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshu1985&bg_color=0d1117&color=3fb950&line=2ea043&point=3fb950&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=priyanshu1985&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&rank_icon=github" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu1985&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9" alt="Top Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=priyanshu1985&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub Streak" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshu1985/priyanshu1985/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshu1985/priyanshu1985/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/priyanshu1985/priyanshu1985/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/priyanshu1985/priyanshu1985/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
-
-</div>
-
-
-## ⚙️ Dynamic Widgets: Setup & Maintenance
-
-Most widgets above are image URLs: they update automatically and do not require a GitHub Actions workflow.
-
-| Widget | Setup | What to check |
-|---|---|---|
-| GitHub stats | Already configured with `priyanshu1985` in the image URL. | If the card stops loading or hits a rate limit, deploy your own fork of [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) to Vercel and replace the image host with your deployment URL. |
-| Top languages | Uses the same GitHub Readme Stats service. | It reflects language usage in public repositories; it is not a measure of skill level. |
-| Streak card | Already configured for this username. | If the provider is unavailable, use another maintained streak-card host and replace the image URL. |
-| Activity graph | Already configured for this username and green colors. | No workflow is required; it is generated by the activity-graph service. |
-| Skill icons | Served by [skillicons.dev](https://skillicons.dev/). | Edit the comma-separated `i=` list in the image URL to add or remove technologies. |
-| Contribution snake | Requires the GitHub Actions workflow included in `.github/workflows/snake.yml`. | Follow the steps below once after uploading the workflow. |
-
-
-- GitHub stats services can be rate-limited or temporarily unavailable; a broken image does not mean your GitHub account is broken.
-- Contribution widgets display GitHub activity, not code quality.
-- The language card summarizes repository language data; it does not represent your proficiency.
-- Pin your strongest, maintained repositories on your GitHub profile so visitors can inspect the actual implementation.
 
 ---
 
 <div align="center">
-### Let's Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-2ea043?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyanshu1985)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu-manke-pm19/)
-
-*Always learning. Always building.*
+*Always learning. Always building. Open to new ideas & collaborations.*
 
 </div>
