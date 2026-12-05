@@ -25,7 +25,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-priyanshu1985-161B22?style=for-the-badge&logo=github&logoColor=3FB950)](https://github.com/priyanshu1985)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Priyanshu_Manke-161B22?style=for-the-badge&logo=linkedin&logoColor=3FB950)](https://www.linkedin.com/in/priyanshu-manke-pm19/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-ykytr1Ap8x-161B22?style=for-the-badge&logo=leetcode&logoColor=3FB950)](https://leetcode.com/u/ykytr1Ap8x/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-161B22?style=for-the-badge&logo=vercel&logoColor=3FB950)](https://portfolio-ten-iota-aiiofedz4k.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-161B22?style=for-the-badge&logo=vercel&logoColor=3FB950)](https://portfolio-ten-iota-aiiofedz4k.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-Connect-2EA043?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:mankepriyanshu19@gmail.com)
 
 </div>
@@ -60,6 +60,7 @@
     "Cloud & Containers"
   ],
   "milestone": "SIH 2025 Grand Finalist",
+  "portfolio": "https://portfolio-ten-iota-aiiofedz4k.vercel.app/",
   "mindset": "Ship cleanly, measure honestly, keep learning"
 }
 ```
@@ -263,6 +264,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-priyanshu1985-161B22?style=for-the-badge&logo=github&logoColor=3FB950)](https://github.com/priyanshu1985)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=3FB950)](https://www.linkedin.com/in/priyanshu-manke-pm19/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-ykytr1Ap8x-161B22?style=for-the-badge&logo=leetcode&logoColor=3FB950)](https://leetcode.com/u/ykytr1Ap8x/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-2EA043?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://portfolio-ten-iota-aiiofedz4k.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-mankepriyanshu19%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=3FB950)](mailto:mankepriyanshu19@gmail.com)
 
 ```text
