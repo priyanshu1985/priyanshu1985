@@ -1,116 +1,261 @@
 <div align="center">
 
-# Priyanshu Manke
+```text
+┌─────────────────────────────────────────────────────────────┐
+│  priyanshu@manke:~$ ./init-portfolio.sh --theme=emerald     │
+├─────────────────────────────────────────────────────────────┤
+│   ____  ____  ___ __   __    _    _   _ ____  _   _ _   _   │
+│  |  _ \|  _ \|_ _|\ \ / /   / \  | \ | / ___|| | | | | | |  │
+│  | |_) | |_) || |  \ V /   / _ \ |  \| \___ \| |_| | | | |  │
+│  |  __/|  _ < | |   | |   / ___ \| |\  |___) |  _  | |_| |  │
+│  |_|   |_| \_\___|  |_|  /_/   \_\_| \_|____/|_| |_|\___/   │
+└─────────────────────────────────────────────────────────────┘
+```
 
-**AI • Full-Stack • Data • Cloud**
+# Building Intelligent Systems. Engineering Scalable Software.
 
-*Curious mind, open perspective — building practical software, AI workflows, and scalable systems.*
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=3FB950&center=true&vCenter=true&width=720&lines=AI+%26+Data+Science+Engineering+Student;Full-Stack+Web+%26+Mobile+Application+Developer;Exploring+LLMs%2C+RAG%2C+Agents+%26+Data+Pipelines;SIH+2025+Grand+Finalist+%7C+Cloud+%26+DevOps+Practitioner" alt="Typing SVG introducing Priyanshu Manke's technical focus" />
+</a>
+
+*AI & Full Stack Developer exploring intelligent applications, data engineering pipelines, and cloud-native technologies.*
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-priyanshu1985-0d1117?style=for-the-badge&logo=github&logoColor=3fb950)](https://github.com/priyanshu1985)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=3fb950)](https://www.linkedin.com/in/priyanshu-manke-pm19/)
+[![GitHub](https://img.shields.io/badge/GitHub-priyanshu1985-161B22?style=for-the-badge&logo=github&logoColor=3FB950)](https://github.com/priyanshu1985)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Priyanshu_Manke-161B22?style=for-the-badge&logo=linkedin&logoColor=3FB950)](https://www.linkedin.com/in/priyanshu-manke-pm19/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-161B22?style=for-the-badge&logo=vercel&logoColor=3FB950)](https://portfolio-ten-iota-aiiofedz4k.vercel.app)
+[![Email](https://img.shields.io/badge/Email-Connect-2EA043?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:mankepriyanshu19@gmail.com)
 
 </div>
 
 ---
 
-### `whoami`
+## 01 · About Me
 
-- 🎓 Engineering student in **AI & Data Science**
-- ⚡ Building across **React, React Native, Node.js, FastAPI & Python**
-- 🤖 Exploring **LLMs, RAG, semantic search & multi-agent workflows**
-- ☁️ Shipping with **AWS, Docker & Supabase**
-- 🏆 **Smart India Hackathon (SIH) 2025** Grand Finalist
-- 🌱 Open-minded collaborator — always down to learn, experiment, and build cool things
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <strong>Engineering Identity</strong><br/><br/>
+      <ul>
+        <li>Engineering student specializing in <strong>Artificial Intelligence &amp; Data Science</strong>.</li>
+        <li>Building end-to-end products across <strong>AI engineering, full-stack development, data engineering, and cloud computing</strong>.</li>
+        <li>Hands-on experience shipping web and mobile applications with <strong>React, React Native, Node.js, Express, and FastAPI</strong>.</li>
+        <li>Actively exploring <strong>LLM integrations, RAG architectures, semantic search, OCR, and multi-agent workflows</strong>.</li>
+        <li>Selected for the <strong>Smart India Hackathon (SIH) 2025 Grand Finale</strong>.</li>
+      </ul>
+    </td>
+    <td width="48%" valign="top">
+      <strong>System Profile</strong>
 
----
+```json
+{
+  "name": "Priyanshu Manke",
+  "location": "Pune, India",
+  "focus": [
+    "AI & LLM Systems",
+    "Full-Stack Engineering",
+    "ETL & Data Pipelines",
+    "Cloud & Containers"
+  ],
+  "milestone": "SIH 2025 Grand Finalist",
+  "mindset": "Ship cleanly, measure honestly, keep learning"
+}
+```
 
-### Tech Stack
-
-<div align="center">
-
-[![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://www.python.org/)
-[![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/)
-[![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)](https://cloud.google.com/)
-[![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)](https://firebase.google.com/)
-[![Render](https://img.shields.io/badge/Render-brightgreen.svg?style=for-the-badge&logo=render&logoColor=white)](https://render.com/)
-[![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
-[![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
-[![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white)](https://www.chartjs.org/)
-[![Context-API](https://img.shields.io/badge/Context--Api-000000.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](https://react.dev/learn/passing-data-deeply-with-context)
-[![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)](https://www.djangoproject.com/)
-[![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)](https://expressjs.com/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
-[![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)](https://jwt.io/)
-[![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
-[![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)](https://redux.js.org/)
-[![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white)](https://react-hook-form.com/)
-[![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)](https://reactrouter.com/)
-[![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white)](https://tanstack.com/query)
-[![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](https://reactnative.dev/)
-[![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](https://react.dev/)
-[![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%23BBDEAD)](https://nodemon.io/)
-[![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)](https://wordpress.org/)
-[![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Amazon DynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white)](https://aws.amazon.com/dynamodb/)
-[![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-[![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
-[![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)](https://www.adobe.com/)
-[![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/)
-[![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
-[![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)](https://matplotlib.org/)
-[![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
-[![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)](https://www.tensorflow.org/)
-[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-[![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
-[![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=%23FF7139)](https://github.com/priyanshu1985)
-[![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://www.postman.com/)
-[![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
-[![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white)](https://store.epicgames.com/)
-[![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white)](https://www.riotgames.com/)
-[![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/)
-
-</div>
+</td>
+  </tr>
+</table>
 
 ---
 
-### GitHub Pulse
+## 02 · Technical Arsenal
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Languages</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=js,py,java&theme=dark" alt="JavaScript, Python, Java" /><br/><br/>
+      <code>JavaScript</code> · <code>Python</code> · <code>Java</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Frontend</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap&theme=dark" alt="React.js, React Native, Tailwind CSS, Bootstrap" /><br/><br/>
+      <code>React.js</code> · <code>React Native</code> · <code>Tailwind CSS</code> · <code>Bootstrap</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Backend</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Node.js, Express.js, FastAPI" /><br/><br/>
+      <code>Node.js</code> · <code>Express.js</code> · <code>FastAPI</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Databases</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=supabase,postgres,mongodb&theme=dark" alt="Supabase, PostgreSQL, MongoDB" /><br/><br/>
+      <code>Supabase</code> · <code>PostgreSQL</code> · <code>MongoDB</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>AI &amp; Data Engineering</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=py,sklearn&theme=dark" alt="Python and Scikit-learn for AI and Data Engineering" /><br/><br/>
+      <code>Gemini API</code> · <code>OpenAI API</code> · <code>Groq</code> · <code>Llama</code> · <code>Pandas</code> · <code>NumPy</code> · <code>Scikit-learn</code> · <code>RAG</code> · <code>OCR</code> · <code>ETL</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Cloud &amp; DevOps</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux&theme=dark" alt="AWS, Docker, Git, GitHub, Linux" /><br/><br/>
+      <code>AWS</code> · <code>Docker</code> · <code>Git</code> · <code>GitHub</code> · <code>Linux</code>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 03 · Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>SnookHead — Cafe Management Platform</h3>
+      <p>Full-stack management platform designed to unify snooker cafe operations across web and mobile interfaces.</p>
+      <ul>
+        <li>Role-based authentication &amp; member management</li>
+        <li>QR-based workflows &amp; wallet integration</li>
+        <li>Table booking with a 30-minute timer</li>
+        <li>Food ordering, billing system &amp; inventory management</li>
+      </ul>
+      <p><strong>Stack:</strong> <code>React</code> · <code>React Native</code> · <code>Node.js</code> · <code>Express</code> · <code>Supabase</code></p>
+      <a href="https://github.com/priyanshu1985/snookhead_App">
+        <img src="https://img.shields.io/badge/View_Repository-snookhead__App-2EA043?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="SnookHead Repository" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>DataTrack — AI Idea Validation Platform</h3>
+      <p>AI-assisted research platform that transforms product concepts into structured, research-backed validation insights.</p>
+      <ul>
+        <li>Multi-agent LLM workflow for problem &amp; plan analysis</li>
+        <li>AI-assisted research &amp; structured insight generation</li>
+        <li>RAG concepts, OCR &amp; semantic search exploration</li>
+        <li>FastAPI backend paired with a React + Tailwind UI</li>
+      </ul>
+      <p><strong>Stack:</strong> <code>React</code> · <code>Tailwind CSS</code> · <code>Python</code> · <code>FastAPI</code> · <code>Groq</code> · <code>Llama 3.3 70B</code></p>
+      <a href="https://github.com/priyanshu1985/insights-copilot">
+        <img src="https://img.shields.io/badge/View_Repository-insights--copilot-2EA043?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="DataTrack Insights Copilot Repository" />
+      </a>
+      <a href="https://insights-copilot-eight.vercel.app">
+        <img src="https://img.shields.io/badge/Live_Demo-Vercel-161B22?style=for-the-badge&logo=vercel&logoColor=3FB950" alt="DataTrack Live Demo" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>AI-Powered Learning Assistant — SIH 2025</h3>
+      <p>Smart India Hackathon 2025 project focused on accessible AI-assisted learning for the Anganwadi ecosystem.</p>
+      <ul>
+        <li>Selected for the <strong>SIH 2025 Grand Finale</strong></li>
+        <li>Designed around community &amp; early-learning workflows</li>
+        <li>Applies generative AI to practical education access</li>
+      </ul>
+      <p><strong>Focus:</strong> <code>Applied AI</code> · <code>Community Education</code> · <code>Full-Stack</code></p>
+      <a href="https://github.com/priyanshu1985?tab=repositories">
+        <img src="https://img.shields.io/badge/Explore_Work-GitHub_Repos-2EA043?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore Repositories on GitHub" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Vasooli AI — ETL &amp; Revenue Recovery Workflow</h3>
+      <p>Data workflow built during a Razorpay hackathon to ingest, clean, and structure financial datasets for automated analysis.</p>
+      <ul>
+        <li>Extracted Kaggle datasets using Python</li>
+        <li>Cleaned and transformed raw records into structured schemas</li>
+        <li>Loaded processed data into Supabase / PostgreSQL</li>
+      </ul>
+      <p><strong>Stack:</strong> <code>Python</code> · <code>Pandas</code> · <code>FastAPI</code> · <code>Supabase</code> · <code>Gemini API</code></p>
+      <a href="https://github.com/priyanshu1985/VasooliAI">
+        <img src="https://img.shields.io/badge/View_Repository-VasooliAI-2EA043?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Vasooli AI Repository" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 04 · Experience & Milestones
+
+| Focus Area | Summary | Context |
+| :--- | :--- | :--- |
+| **SIH 2025 Grand Finalist** | Built an AI-powered learning assistant tailored for the Anganwadi context and earned selection for the national Grand Finale. | Smart India Hackathon 2025 |
+| **Full-Stack Application Development** | Built end-to-end web and mobile product features covering auth, QR workflows, timers, billing, and APIs using React, React Native, Node.js, Express, and Supabase. | `SnookHead` &amp; Product Builds |
+| **Applied AI &amp; Agent Workflows** | Implemented multi-agent research pipelines combining FastAPI, Groq, Llama 3.3 70B, RAG patterns, OCR, and semantic search concepts. | `DataTrack` (`insights-copilot`) |
+| **Hackathon Data Engineering** | Built Python ETL workflows extracting Kaggle datasets, transforming schemas, and loading clean records into Supabase. | `Vasooli AI` (Razorpay Hackathon) |
+| **Cloud &amp; Deployment Workflows** | Worked with AWS (EC2, S3, CloudFront, ECR, ECS, Route 53), Docker containers, Vercel, Firebase, and GitHub Actions automation. | Cloud &amp; DevOps Practice |
+
+---
+
+## 05 · GitHub Analytics Dashboard
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=priyanshu1985&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&rank_icon=github" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu1985&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9" alt="Top Languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=priyanshu1985&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&ring_color=2EA043&rank_icon=github" alt="Priyanshu Manke's GitHub Statistics" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=priyanshu1985&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E6EDF3" alt="Priyanshu Manke's Most Used Languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=priyanshu1985&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=priyanshu1985&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=3FB950&sideLabels=8B949E&dates=8B949E&stroke=21262D" alt="Priyanshu Manke's GitHub Contribution Streak" />
 
 <br/><br/>
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=priyanshu1985&bg_color=0D1117&color=E6EDF3&line=2EA043&point=3FB950&area=true&area_color=2EA043&hide_border=true" alt="Priyanshu Manke's GitHub Contribution Activity Graph" />
+
+</div>
+
+---
+
+## 06 · Contribution Snake
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshu1985/priyanshu1985/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshu1985/priyanshu1985/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/priyanshu1985/priyanshu1985/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated GitHub contribution grid snake" src="https://raw.githubusercontent.com/priyanshu1985/priyanshu1985/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
 </div>
 
 ---
 
+## 07 · Currently Exploring
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Agentic AI &amp; RAG</strong><br/>
+      Multi-agent orchestration, structured LLM outputs, semantic retrieval, and evaluation loops.
+    </td>
+    <td width="33%" valign="top">
+      <strong>Data Pipelines</strong><br/>
+      Clean ETL workflows, schema validation, and analytical data modeling with Python &amp; SQL.
+    </td>
+    <td width="33%" valign="top">
+      <strong>Cloud-Native Shipping</strong><br/>
+      Containerized backends with Docker, FastAPI, AWS services, and automated CI/CD.
+    </td>
+  </tr>
+</table>
+
+---
+
 <div align="center">
 
-*Always learning. Always building. Open to new ideas & collaborations.*
+### Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-priyanshu1985-161B22?style=for-the-badge&logo=github&logoColor=3FB950)](https://github.com/priyanshu1985)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=3FB950)](https://www.linkedin.com/in/priyanshu-manke-pm19/)
+[![Email](https://img.shields.io/badge/Email-mankepriyanshu19%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=3FB950)](mailto:mankepriyanshu19@gmail.com)
+
+```text
+priyanshu@github:~$ echo "Always learning. Always building."
+```
 
 </div>
