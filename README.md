@@ -131,12 +131,12 @@
       </a>
     </td>
     <td width="50%" valign="top">
-      <h3>DataTrack — AI Idea Validation Platform</h3>
-      <p>AI-assisted research platform that transforms product concepts into structured, research-backed validation insights.</p>
+      <h3>DataTrack — AI Idea Validation (SIH 2025)</h3>
+      <p>Smart India Hackathon 2025 Grand Finale project — an AI-assisted research platform that turns product ideas into structured, research-backed validation insights.</p>
       <ul>
+        <li>Selected for the <strong>SIH 2025 Grand Finale</strong></li>
         <li>Multi-agent LLM workflow for problem &amp; plan analysis</li>
-        <li>AI-assisted research &amp; structured insight generation</li>
-        <li>RAG concepts, OCR &amp; semantic search exploration</li>
+        <li>RAG concepts, OCR, semantic search &amp; structured insight generation</li>
         <li>FastAPI backend paired with a React + Tailwind UI</li>
       </ul>
       <p><strong>Stack:</strong> <code>React</code> · <code>Tailwind CSS</code> · <code>Python</code> · <code>FastAPI</code> · <code>Groq</code> · <code>Llama 3.3 70B</code></p>
@@ -150,16 +150,19 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>AI-Powered Learning Assistant — SIH 2025</h3>
-      <p>Smart India Hackathon 2025 project focused on accessible AI-assisted learning for the Anganwadi ecosystem.</p>
+      <h3>NEXUS — Crisis Coordination OS</h3>
+      <p>Distributed, offline-first crisis coordination platform for hospitality, built for <strong>Solution Challenge 2026 India · Build with AI</strong>.</p>
       <ul>
-        <li>Selected for the <strong>SIH 2025 Grand Finale</strong></li>
-        <li>Designed around community &amp; early-learning workflows</li>
-        <li>Applies generative AI to practical education access</li>
+        <li>Fuses sensor signals, staff reports &amp; guest inputs into one operational view</li>
+        <li>Routes role-specific instructions without requiring internet connectivity</li>
+        <li>Multi-app architecture with Duty Manager Dashboard &amp; Guest Panic PWA</li>
       </ul>
-      <p><strong>Focus:</strong> <code>Applied AI</code> · <code>Community Education</code> · <code>Full-Stack</code></p>
-      <a href="https://github.com/priyanshu1985?tab=repositories">
-        <img src="https://img.shields.io/badge/Explore_Work-GitHub_Repos-2EA043?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore Repositories on GitHub" />
+      <p><strong>Stack:</strong> <code>TypeScript</code> · <code>React</code> · <code>Vite</code> · <code>Firebase</code> · <code>Cloud Functions</code></p>
+      <a href="https://github.com/priyanshu1985/nexus">
+        <img src="https://img.shields.io/badge/View_Repository-nexus-2EA043?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="NEXUS Repository" />
+      </a>
+      <a href="https://nexus-f0ef1.web.app/">
+        <img src="https://img.shields.io/badge/Live_Demo-Firebase-161B22?style=for-the-badge&logo=firebase&logoColor=3FB950" alt="NEXUS Live Demo" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -184,10 +187,10 @@
 
 | Focus Area | Summary | Context |
 | :--- | :--- | :--- |
-| **SIH 2025 Grand Finalist** | Built an AI-powered learning assistant tailored for the Anganwadi context and earned selection for the national Grand Finale. | Smart India Hackathon 2025 |
+| **SIH 2025 Grand Finalist** | Built **DataTrack**, an AI-powered idea validation and research platform, and earned selection for the national Grand Finale. | Smart India Hackathon 2025 |
 | **Full-Stack Application Development** | Built end-to-end web and mobile product features covering auth, QR workflows, timers, billing, and APIs using React, React Native, Node.js, Express, and Supabase. | `SnookHead` &amp; Product Builds |
 | **Applied AI &amp; Agent Workflows** | Implemented multi-agent research pipelines combining FastAPI, Groq, Llama 3.3 70B, RAG patterns, OCR, and semantic search concepts. | `DataTrack` (`insights-copilot`) |
-| **Hackathon Data Engineering** | Built Python ETL workflows extracting Kaggle datasets, transforming schemas, and loading clean records into Supabase. | `Vasooli AI` (Razorpay Hackathon) |
+| **Distributed &amp; Hackathon Systems** | Built an offline-first hospitality crisis coordination platform (`NEXUS`) for Solution Challenge 2026 India and Python ETL workflows (`Vasooli AI`) for a Razorpay hackathon. | `NEXUS` &amp; `Vasooli AI` |
 | **Cloud &amp; Deployment Workflows** | Worked with AWS (EC2, S3, CloudFront, ECR, ECS, Route 53), Docker containers, Vercel, Firebase, and GitHub Actions automation. | Cloud &amp; DevOps Practice |
 
 ---
