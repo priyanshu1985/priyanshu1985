@@ -24,6 +24,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-priyanshu1985-161B22?style=for-the-badge&logo=github&logoColor=3FB950)](https://github.com/priyanshu1985)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Priyanshu_Manke-161B22?style=for-the-badge&logo=linkedin&logoColor=3FB950)](https://www.linkedin.com/in/priyanshu-manke-pm19/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-ykytr1Ap8x-161B22?style=for-the-badge&logo=leetcode&logoColor=3FB950)](https://leetcode.com/u/ykytr1Ap8x/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-161B22?style=for-the-badge&logo=vercel&logoColor=3FB950)](https://portfolio-ten-iota-aiiofedz4k.vercel.app)
 [![Email](https://img.shields.io/badge/Email-Connect-2EA043?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:mankepriyanshu19@gmail.com)
 
@@ -117,20 +118,6 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>SnookHead — Cafe Management Platform</h3>
-      <p>Full-stack management platform designed to unify snooker cafe operations across web and mobile interfaces.</p>
-      <ul>
-        <li>Role-based authentication &amp; member management</li>
-        <li>QR-based workflows &amp; wallet integration</li>
-        <li>Table booking with a 30-minute timer</li>
-        <li>Food ordering, billing system &amp; inventory management</li>
-      </ul>
-      <p><strong>Stack:</strong> <code>React</code> · <code>React Native</code> · <code>Node.js</code> · <code>Express</code> · <code>Supabase</code></p>
-      <a href="https://github.com/priyanshu1985/snookhead_App">
-        <img src="https://img.shields.io/badge/View_Repository-snookhead__App-2EA043?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="SnookHead Repository" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
       <h3>DataTrack — AI Idea Validation (SIH 2025)</h3>
       <p>Smart India Hackathon 2025 Grand Finale project — an AI-assisted research platform that turns product ideas into structured, research-backed validation insights.</p>
       <ul>
@@ -147,8 +134,6 @@
         <img src="https://img.shields.io/badge/Live_Demo-Vercel-161B22?style=for-the-badge&logo=vercel&logoColor=3FB950" alt="DataTrack Live Demo" />
       </a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>NEXUS — Crisis Coordination OS</h3>
       <p>Distributed, offline-first crisis coordination platform for hospitality, built for <strong>Solution Challenge 2026 India · Build with AI</strong>.</p>
@@ -163,6 +148,22 @@
       </a>
       <a href="https://nexus-f0ef1.web.app/">
         <img src="https://img.shields.io/badge/Live_Demo-Firebase-161B22?style=for-the-badge&logo=firebase&logoColor=3FB950" alt="NEXUS Live Demo" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>SnookHead — Cafe Management Platform</h3>
+      <p>Full-stack management platform designed to unify snooker cafe operations across web and mobile interfaces.</p>
+      <ul>
+        <li>Role-based authentication &amp; member management</li>
+        <li>QR-based workflows &amp; wallet integration</li>
+        <li>Table booking with a 30-minute timer</li>
+        <li>Food ordering, billing system &amp; inventory management</li>
+      </ul>
+      <p><strong>Stack:</strong> <code>React</code> · <code>React Native</code> · <code>Node.js</code> · <code>Express</code> · <code>Supabase</code></p>
+      <a href="https://github.com/priyanshu1985/snookhead_App">
+        <img src="https://img.shields.io/badge/View_Repository-snookhead__App-2EA043?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="SnookHead Repository" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -205,6 +206,12 @@
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=priyanshu1985&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=3FB950&sideLabels=8B949E&dates=8B949E&stroke=21262D" alt="Priyanshu Manke's GitHub Contribution Streak" />
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/ykytr1Ap8x/">
+  <img src="https://leetcard.jacoblin.cool/ykytr1Ap8x?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="Priyanshu Manke's LeetCode Stats" />
+</a>
 
 <br/><br/>
 
@@ -255,6 +262,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-priyanshu1985-161B22?style=for-the-badge&logo=github&logoColor=3FB950)](https://github.com/priyanshu1985)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=3FB950)](https://www.linkedin.com/in/priyanshu-manke-pm19/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-ykytr1Ap8x-161B22?style=for-the-badge&logo=leetcode&logoColor=3FB950)](https://leetcode.com/u/ykytr1Ap8x/)
 [![Email](https://img.shields.io/badge/Email-mankepriyanshu19%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=3FB950)](mailto:mankepriyanshu19@gmail.com)
 
 ```text
