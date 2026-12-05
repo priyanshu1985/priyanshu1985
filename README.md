@@ -147,19 +147,6 @@ Most widgets above are image URLs: they update automatically and do not require 
 | Skill icons | Served by [skillicons.dev](https://skillicons.dev/). | Edit the comma-separated `i=` list in the image URL to add or remove technologies. |
 | Contribution snake | Requires the GitHub Actions workflow included in `.github/workflows/snake.yml`. | Follow the steps below once after uploading the workflow. |
 
-### Enable the contribution snake
-
-1. Open your profile repository: [github.com/priyanshu1985/priyanshu1985](https://github.com/priyanshu1985/priyanshu1985).
-2. Add the supplied workflow file at `.github/workflows/snake.yml` (keep the folders and filename exactly as shown).
-3. In the repository, open **Settings → Actions → General → Workflow permissions**.
-4. Select **Read and write permissions**, then save.
-5. Open the **Actions** tab, choose **Generate contribution snake**, and click **Run workflow**.
-6. After it succeeds, GitHub will create/update the `output` branch. The snake image in this README will then load.
-7. The workflow is scheduled to refresh daily; you can also run it manually from the Actions tab.
-
-If the workflow fails, check that Actions are enabled for the repository and that the workflow has permission to write to the `output` branch.
-
-### Keep the numbers honest
 
 - GitHub stats services can be rate-limited or temporarily unavailable; a broken image does not mean your GitHub account is broken.
 - Contribution widgets display GitHub activity, not code quality.
@@ -169,7 +156,6 @@ If the workflow fails, check that Actions are enabled for the repository and tha
 ---
 
 <div align="center">
-
 ### Let's Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-2ea043?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyanshu1985)
